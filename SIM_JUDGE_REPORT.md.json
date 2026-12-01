@@ -1,0 +1,100 @@
+{
+ "slug": "best-survival-game-20261130-2200",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 2,
+ "total_tokens": 5673,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is visibly a playable survival game with day/night, health/hunger/warmth, inventory, crafting, objectives, and threats; B is only a simple block-dodging arcade game."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A shows gathering, crafting, survival objectives, and night danger; B has only dodge-and-collect repetition."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A presents readable HUD, crafting, status, and threat feedback; B is functional but very bare."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A has a distinct rainy night mood, lighting, creatures, and cohesive HUD; B is generic minimalist shapes."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's outline shows more clearly separated systems for world, player, crafting, day/night, rendering, and shots."
+       }
+      ],
+      "reason": "Entry A overwhelmingly wins criterion 1 because it is a complete visible survival game, while Entry B is a simple arcade dodger with no survival systems.",
+      "tokens": 2779
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B visibly shows a survival game with day/night, health/hunger/warmth, inventory, gathering, crafting, and threats; A is a simple block-dodging arcade game."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B shows gathering leading to crafting and night danger, while A only has dodging and coin collection."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B presents readable HUD, pickups, and threat cues; A is functional but minimal."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B has a distinct rainy forest mood, lighting, creatures, and matching HUD art; A is generic."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's outline is more cleanly split into survival-specific modules with clear responsibilities."
+       }
+      ],
+      "reason": "B is clearly a complete playable survival game with visible systems and atmosphere, while A is only a simple arcade dodger.",
+      "tokens": 2894
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 5673
+   }
+  ]
+ ]
+}
